@@ -19,7 +19,7 @@ All on complete autopilot – no manual work required.
 - **Lead Scraping**: Searches Google Places for targeted business types (e.g., restaurants, clinics, salons)
 - **Data Cleaning & Enrichment**: Extracts clean company name, address, phone, website, domain, rating, reviews
 - **AI-Personalized Emails**: GPT-4o-mini generates warm, human-like cold emails with personalized compliments and pain points
-- **Email Discovery**: Scrapes /contact pages for real emails or generates smart guesses (info@domain.com)
+- **Email Discovery**: Scrapes /contact pages for real emails
 - **Central Dashboard**: All leads, generated emails, and status tracked in Google Sheets
 - **Automated Outreach**: Sends emails via Gmail + optional SMS via Twilio
 - **Status Tracking**: Automatically marks sent, no email found, etc.
